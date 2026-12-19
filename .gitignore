@@ -3,3 +3,9 @@ node_modules
 
 # Environment variables
 !.env.example
+
+# Environment secrets & malware drop folders
+.env
+.env.*
+!.env*.example
+.tmp/
